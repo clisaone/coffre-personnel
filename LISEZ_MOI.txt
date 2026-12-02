@@ -1,0 +1,6 @@
+COFFRE PERSONNEL — PWA DE LABORATOIRE
+Prototype avec deux fiches fictives prédéfinies. Seul leur indice est conservé dans localStorage. Aucun identifiant réel, formulaire de connexion tiers, serveur de collecte, accès au trousseau ou authentification biométrique.
+
+Installation : décompresser et publier tous les fichiers ensemble sur un hébergement statique HTTPS (par exemple GitHub Pages). Ouvrir l'adresse HTTPS dans Safari sur iPhone, toucher Partager, Sur l'écran d'accueil, puis Ouvrir comme app web si proposé et Ajouter. Ouvrir l'icône, sélectionner une fiche de test puis Enregistrer. Le mode hors connexion dépend de l'installation réussie du service worker. Le stockage local peut être effacé par le navigateur ou l'utilisateur. Aucun compte Apple développeur nécessaire.
+
+Test sur ordinateur : dans ce dossier, python -m http.server 8000 puis ouvrir http://localhost:8000. Pour iPhone, utiliser un hébergement HTTPS plutôt qu'une adresse HTTP du réseau local. Les véritables identifiants doivent être gérés dans Mots de passe d'Apple.
